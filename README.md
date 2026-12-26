@@ -18,6 +18,15 @@ You do need Node.js and Python to re-make the data files or run the tests.
 
 ## Put it online
 
+The live site is served by GitHub Pages from the `gh-pages` branch, which holds a copy of `site/`.
+After changing anything in `site/`, commit, then publish with:
+
+```
+git subtree push --prefix site origin gh-pages
+```
+
+To host it somewhere else instead:
+
 1. Upload the whole `site/` folder to any ordinary web host, keeping its sub-folders.
 2. Open the address of `index.html`. That is all.
 
