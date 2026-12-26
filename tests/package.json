@@ -1,0 +1,9 @@
+{
+  "name": "model-from-scratch-tests",
+  "private": true,
+  "description": "Test dependency for the page accessibility scan. Playwright itself is expected at /opt/npm-tools (see tests/page/_util.js).",
+  "license": "MIT",
+  "dependencies": {
+    "axe-core": "4.14.1"
+  }
+}

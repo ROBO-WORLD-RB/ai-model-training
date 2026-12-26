@@ -1,0 +1,17 @@
+/* The two typefaces, and nothing else. Both are SIL Open Font License 1.1 (licence texts are beside the files).
+ * Kept apart from site.css so that the files can be swapped for data: URIs without touching anything else. */
+@font-face {
+  font-family: "Martian Mono";
+  src: url("../fonts/martian-mono-latin-wdth-normal.woff2") format("woff2");
+  font-weight: 100 800;
+  font-stretch: 75% 112.5%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("../fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
